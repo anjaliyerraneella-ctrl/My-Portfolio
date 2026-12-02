@@ -20,3 +20,5 @@ This portfolio showcases my personal profile, skills, and web development work.
 
 ## Developer
 Anjali
+
+Portfolio deployment update.
